@@ -9,6 +9,13 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class WelcomeRestController {
 	
+	@GetMapping("/")
+	public ResponseEntity<String> index(){
+		String resPayload ="Welcome to Ashok IT, This app running in Render cloud...!";
+		return new ResponseEntity<String>(resPayload, HttpStatus.OK);
+	}
+	
+	
 	@GetMapping("/welcome")
 	public ResponseEntity<String> getWelcomeMsessage(){
 		String resPayload ="Welcome to Ashok IT";
